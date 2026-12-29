@@ -27,7 +27,7 @@ jobs:
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
           mkdir public
-          cp -R assets projects index.html 404.html styles.css script.js robots.txt sitemap.xml public/
+          cp -R assets projects index.html training.html 404.html styles.css script.js service-worker.js robots.txt sitemap.xml public/
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:

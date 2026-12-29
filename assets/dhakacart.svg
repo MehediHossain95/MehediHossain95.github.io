@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" stroke="#7c939e" stroke-linejoin="round" stroke-width="1.4" fill="none">
+  <g stroke="#1998a9" stroke-dasharray="5 4"><path d="M48 197v-85l114-58M412 197v-85L298 54M230 86v150"/></g><path stroke="#258e9d" stroke-dasharray="4 6" d="M18 179 230 75l212 104-212 105Zm0 0v39l212 99 212-99v-39M230 75V18M18 179l212 99 212-99M230 282v34"/><g transform="translate(122 177) scale(0.68)">
+  <path d="M0-40 88 0v22L0 62l-88-40V0Z" fill="#1e2c36"/>
+  <path d="M-88 0 0 40 88 0 0-40Z" fill="#314451"/>
+  <path d="M0 40v22M-74 16l38 17" stroke="#90a6b2"/><path d="m20 41 5-2m7-3 5-2m7-3 5-2" stroke="#45e5f0" stroke-width="3"/>
+  </g><g transform="translate(122 156) scale(0.68)">
+  <path d="M0-40 88 0v22L0 62l-88-40V0Z" fill="#1e2c36"/>
+  <path d="M-88 0 0 40 88 0 0-40Z" fill="#314451"/>
+  <path d="M0 40v22M-74 16l38 17" stroke="#90a6b2"/><path d="m20 41 5-2m7-3 5-2m7-3 5-2" stroke="#45e5f0" stroke-width="3"/>
+  </g><g transform="translate(338 177) scale(0.68)">
+  <path d="M0-40 88 0v22L0 62l-88-40V0Z" fill="#1e2c36"/>
+  <path d="M-88 0 0 40 88 0 0-40Z" fill="#314451"/>
+  <path d="M0 40v22M-74 16l38 17" stroke="#90a6b2"/><path d="m20 41 5-2m7-3 5-2m7-3 5-2" stroke="#45e5f0" stroke-width="3"/>
+  </g><g transform="translate(338 156) scale(0.68)">
+  <path d="M0-40 88 0v22L0 62l-88-40V0Z" fill="#1e2c36"/>
+  <path d="M-88 0 0 40 88 0 0-40Z" fill="#314451"/>
+  <path d="M0 40v22M-74 16l38 17" stroke="#90a6b2"/><path d="m20 41 5-2m7-3 5-2m7-3 5-2" stroke="#45e5f0" stroke-width="3"/>
+  </g><g transform="translate(230 233) scale(0.72)">
+  <path d="M0-40 88 0v22L0 62l-88-40V0Z" fill="#1e2c36"/>
+  <path d="M-88 0 0 40 88 0 0-40Z" fill="#314451"/>
+  <path d="M0 40v22M-74 16l38 17" stroke="#90a6b2"/><path d="m20 41 5-2m7-3 5-2m7-3 5-2" stroke="#45e5f0" stroke-width="3"/>
+  </g>
+  <path d="M230 135 160 101V39l70 32 70-32v62Z" fill="#1c3840" stroke="#37dcec"/><path d="M230 7 160 39l70 32 70-32Z" fill="#226572" stroke="#37dcec"/><path d="M230 71v64M174 76l39 19m31 1 40-19" stroke="#37dcec"/>
+</svg>

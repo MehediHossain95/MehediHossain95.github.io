@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security Onion | Md Mehedi Hossain</title>
+  <meta name="description" content="Building a standalone network monitoring lab with Security Onion and a Dell PowerEdge server.">
+  <link rel="canonical" href="https://mehedihossain95.github.io/projects/monitoring/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Security Onion | Md Mehedi Hossain">
+  <meta property="og:description" content="Building a standalone network monitoring lab with Security Onion and a Dell PowerEdge server.">
+  <meta property="og:url" content="https://mehedihossain95.github.io/projects/monitoring/">
+  <meta property="og:image" content="https://mehedihossain95.github.io/assets/preview.png">
+  <meta property="og:image:alt" content="Md Mehedi Hossain, cybersecurity and engineering">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js"></script>
+</head>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap toolbar">
+      <a class="brand" href="/" aria-label="Mehedi Hossain home">
+        <svg viewBox="0 0 44 30" width="46" height="32" aria-hidden="true"><path d="M1 26 8 4h6l3 12L27 4h6l-7 22h-6l4-12-9 10-3-10-4 12Z" fill="currentColor"/><path d="m37 4-2.6 8h-2.7L30 17.6h2.6L30 26h6l7-22Z" fill="var(--accent, #30e1f6)"/></svg>
+      </a>
+      <button class="menu" aria-expanded="false" aria-controls="primary" type="button" hidden>Menu <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg></button>
+      <nav id="primary" aria-label="Main">
+        <a href="/#about">About</a>
+        <a href="/#projects">Work</a>
+        <a href="/#experience">Experience</a>
+        <a href="/#writing">Writing</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+      <div class="utility">
+        <button id="theme" type="button" aria-label="Dark mode" aria-pressed="true" hidden>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 14A9.2 9.2 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg>
+        </button>
+        <a class="github" href="https://github.com/MehediHossain95">GitHub <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap reading">
+    <article>
+      <a href="/#projects">← Back to my work</a>
+      <p class="eyebrow">Network security · Monitoring lab</p>
+      <h1>Security Onion</h1>
+      <figure class="diagram"><img src="/assets/monitoring.svg" width="460" height="330" alt=""><figcaption>Network traffic → Security Onion → Event review</figcaption></figure>
+      <p class="lede">What can I learn from a monitoring stack on one physical server?</p>
+      <p>I wanted to look at network traffic, detection events and the logs behind them without having to manage a cluster. I installed and configured Security Onion 2.4.110 in standalone mode on a Dell PowerEdge server.</p>
+      <h2>How the lab fits together</h2>
+      <p>Standalone mode put the sensor and analysis services on the same machine. That gave me one place to follow the path from a network event to the evidence I would review as an analyst.</p>
+      <ol>
+        <li><strong>Observe.</strong> Start with the network traffic the sensor can actually see.</li>
+        <li><strong>Correlate.</strong> Compare detection events with the surrounding connection logs.</li>
+        <li><strong>Investigate.</strong> Use the event timeline to decide what warrants a closer look.</li>
+      </ol>
+      <h2>The trade-off</h2>
+      <p>Capture, storage and search compete for the same resources. A busy query can affect the rest of a single-server lab. I would measure packet loss, ingest rate and disk retention before choosing a topology for a larger network.</p>
+      <p>The result was a standalone installation on physical hardware. That gave me a working environment for network monitoring and incident analysis. I haven’t published throughput benchmarks or production traffic.</p>
+      <a href="https://www.linkedin.com/in/mehedi95/">My LinkedIn profile ↗</a>
+      <div class="actions"><a href="/projects/dhakacart/">Next · DhakaCart →</a></div>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap trail">
+      <span>© Md Mehedi Hossain</span>
+      <nav aria-label="Social">
+        <a href="https://github.com/MehediHossain95">GitHub <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a href="https://www.linkedin.com/in/mehedi95/">LinkedIn <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a href="https://medium.com/@mdmehedihossain">Medium <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </nav>
+      <a class="top" href="#home" aria-label="Back to top"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 22V3M4 11l8-8 8 8"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
