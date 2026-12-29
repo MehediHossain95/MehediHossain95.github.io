@@ -79,7 +79,10 @@ function robot() {
   const canvas=stage.querySelector('canvas');
   const motion=document.querySelector('.motion');
   let loading=false, stop, nearby=false, failed=false;
-  let paused=readSetting('robot')==='paused';
+  // On phones, keep the lightweight portrait until the visitor requests 3D.
+  const savedMotion=readSetting('robot');
+  const touchFirst=window.matchMedia('(hover: none), (pointer: coarse), (max-width: 760px)').matches;
+  let paused=savedMotion==='paused'||(savedMotion!=='playing'&&touchFirst);
   function syncButton() {
     motion.classList.toggle('paused',paused);
     motion.setAttribute('aria-label',paused?'Play robot':'Pause robot');
