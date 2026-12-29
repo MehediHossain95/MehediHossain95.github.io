@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mehedi Hossain | Healthcare software and applied AI</title>
-  <meta name="description" content="Explore Mehedi Hossain’s work in hospital software, applied AI, security operations and infrastructure reliability at Zain Technologies.">
+  <title>Mehedi Hossain | Networks, security and software</title>
+  <meta name="description" content="Notes on Linux storage, Docker, mail servers and security operations, alongside software projects by Mehedi Hossain.">
   <link rel="canonical" href="https://mehedihossain95.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Mehedi Hossain | Healthcare software and applied AI">
-  <meta property="og:description" content="Explore Mehedi Hossain’s work in hospital software, applied AI, security operations and infrastructure reliability at Zain Technologies.">
+  <meta property="og:title" content="Mehedi Hossain | Networks, security and software">
+  <meta property="og:description" content="Notes on Linux storage, Docker, mail servers and security operations, alongside software projects by Mehedi Hossain.">
   <meta property="og:url" content="https://mehedihossain95.github.io/">
   <meta property="og:image" content="https://mehedihossain95.github.io/assets/preview.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -33,58 +33,68 @@
   <main id="main" class="wrap">
     <section class="hero" id="about">
       <div>
-        <p class="eyebrow">Software engineering · Kuwait</p>
-        <h1>Mehedi <em>Hossain</em></h1>
-        <p class="lede">I build healthcare software and AI assistants at Zain Technologies. My work connects clinical workflows, cybersecurity and infrastructure.</p>
+        <p class="eyebrow">Networks / Security / Software</p>
+        <h1>Mehedi <br>Hossain<span>.</span></h1>
+        <p class="lede">I work on networks and Linux servers. I also build software for hospitals at Zain Technologies.</p>
         <div class="actions">
-          <a class="primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
-          <a href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+          <a class="primary" href="#projects">Browse my notes <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/MehediHossain95">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <figure>
-        <img width="480" height="400" src="/assets/layers.svg" alt="">
-        <figcaption>01 / Clinical workflows &nbsp; 02 / AI &nbsp; 03 / Infrastructure</figcaption>
+        <img width="480" height="400" src="/assets/layers.svg" alt="Illustration of three networked servers">
       </figure>
     </section>
     <section class="band" id="projects">
-      <h2>Selected work</h2>
+      <h2>Field notes</h2>
       <div class="cards">
-        <a class="card" href="/projects/zain-hms/">
-          <span class="eyebrow">01 / Healthcare systems</span>
-          <h3>ZAIN HMS <span aria-hidden="true">↗</span></h3>
-          <p>Keeping patient records separate across hospital branches, even when a clinician switches sessions quickly.</p>
-          <small>Django · PostgreSQL · Alpine.js</small>
+        <a class="card" href="/projects/mail/">
+          <span class="eyebrow">01 / Carbonio / Zimbra</span>
+          <h3>Mail server operations <span aria-hidden="true">↗</span></h3>
+          <p>Let’s Encrypt renewed the certificate. Why is the mail server still serving the old one?</p>
+          <small>TLS · Certbot · Linux</small>
         </a>
-        <a class="card" href="/projects/ai-copilot/">
-          <span class="eyebrow">02 / Applied AI</span>
-          <h3>ZAIN AI Copilot <span aria-hidden="true">↗</span></h3>
-          <p>Connecting a streaming assistant to hospital workflows while keeping access decisions in the application.</p>
-          <small>Python · LangGraph · WebSockets</small>
+        <a class="card" href="/projects/linux/">
+          <span class="eyebrow">02 / Systems / storage</span>
+          <h3>Linux disk expansion <span aria-hidden="true">↗</span></h3>
+          <p>A virtual disk gets bigger, but the filesystem still reports the same amount of free space.</p>
+          <small>Linux · LVM · Filesystems</small>
         </a>
-        <a class="card" href="/projects/dhakacart/">
-          <span class="eyebrow">03 / Cloud reliability</span>
-          <h3>DhakaCart <span aria-hidden="true">↗</span></h3>
-          <p>Moving an e-commerce reliability exercise from a single machine to a repeatable, automated deployment.</p>
-          <small>AWS · Terraform · Docker</small>
+        <a class="card" href="/projects/docker/">
+          <span class="eyebrow">03 / Containers / development</span>
+          <h3>Docker volumes <span aria-hidden="true">↗</span></h3>
+          <p>Why changing a file on your laptop can change what a running container sees.</p>
+          <small>Docker · Bind mounts · Volumes</small>
         </a>
       </div>
     </section>
     <section class="band split" id="experience">
       <h2>Experience</h2>
       <div>
-        <h3>Founder &amp; CTO · Zain Technologies</h3>
-        <p>I work with hospital teams to turn everyday problems into software requirements. That includes deciding who can access a record, how a clinician reviews AI output and what should happen if a service goes offline.</p>
         <h3>Security operations · KAF</h3>
-        <p>My background in incident response, threat monitoring and network security shapes how I design access controls and investigate failures.</p>
-        <h3 id="skills">Engineering practice</h3>
-        <p>I use Django and PostgreSQL for application workflows, Python and LangGraph for AI services, and automated checks to test changes before release.</p>
-        <a href="https://github.com/MehediHossain95/docker-volumes-guide">Read my guide to Docker storage ↗</a>
+        <p>My background is in network monitoring and incident response. I’ve worked with firewall rules, traffic analysis and alerts from endpoints across enterprise networks.</p>
+        <h3 id="skills">Linux and mail infrastructure</h3>
+        <p>I maintain mail services and document the fixes, from renewing a certificate to finding out why a file watcher keeps restarting.</p>
+        <a href="https://github.com/MehediHossain95/Mail-Server">Carbonio troubleshooting notes ↗</a>
+        <h3>Founder &amp; CTO · Zain Technologies</h3>
+        <p>I work with hospital teams on software for clinical staff. One problem I’ve been working through is how to keep a patient’s chart accurate when requests finish out of order.</p>
+      </div>
+    </section>
+    <section class="band split">
+      <h2>Projects</h2>
+      <div>
+        <a class="project" href="/projects/dhakacart/">DhakaCart <span aria-hidden="true">↗</span></a>
+        <p>Moving an e-commerce reliability exercise from a single machine to a repeatable, automated deployment.</p>
+        <a class="project" href="/projects/zain-hms/">ZAIN HMS <span aria-hidden="true">↗</span></a>
+        <p>Keeping patient records separate across hospital branches, even when a clinician switches sessions quickly.</p>
+        <a class="project" href="/projects/ai-copilot/">ZAIN AI Copilot <span aria-hidden="true">↗</span></a>
+        <p>Connecting a streaming assistant to hospital workflows while keeping access decisions in the application.</p>
       </div>
     </section>
     <section class="band split" id="contact">
-      <h2>Get in touch</h2>
+      <h2>Contact</h2>
       <div>
-        <p>Working on a healthcare workflow, an AI integration or a reliability issue? Send me a short description. Please leave out patient information and credentials.</p>
+        <p>Email is the best way to reach me. If you’re writing about a technical issue, please leave out credentials and patient details.</p>
         <a href="mailto:mhbabo95@outlook.com">mhbabo95@outlook.com ↗</a>
       </div>
     </section>

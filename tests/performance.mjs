@@ -4,7 +4,7 @@ import {launch} from 'chrome-launcher';
 import {serve} from './server.mjs';
 
 const browser = await launch({
-  chromePath:chromium.executablePath(),
+  chromePath:process.env.GITHUB_ACTIONS ? "/usr/bin/google-chrome" : chromium.executablePath(),
   chromeFlags:['--headless','--disable-dev-shm-usage']
 });
 const server = await serve();

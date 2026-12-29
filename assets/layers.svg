@@ -1,16 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none" stroke="#164bc2" stroke-width="1.5" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none" stroke="#1746ba" stroke-width="1.6" stroke-linejoin="round">
 <defs>
-<pattern id="grid" width="24" height="14" patternUnits="userSpaceOnUse"><path d="M0 7 12 0l12 7-12 7Z" stroke="#cad9f5" stroke-width=".65"/></pattern>
-<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 5 0" stroke="#2858cc" stroke-width=".8"/></pattern>
-<g id="layer"><path fill="#a1c2ff" d="m85 0 155 87 155-87v14l-155 87L85 14Z"/><path fill="#2452bf" d="m240 87 155-87v14l-155 87Z"/><path fill="#f6faff" d="m85 0 155-87L395 0 240 87Z"/><path stroke-dasharray="3 4" d="m105 0 135-76L375 0 240 76Z"/></g>
-<g id="node"><circle fill="white" r="8"/><circle fill="#194aca" r="3"/></g></defs>
-<path fill="url(#grid)" stroke="none" d="M0 0h480v400H0z"/>
-<path stroke-dasharray="5 5" d="M240 7v386M85 89v200m310-200v200M24 201h432"/>
-<path fill="#739bee" opacity=".25" stroke="none" d="m85 309 155-87 155 87-155 87Z"/>
-<g transform="translate(0 273)"><use href="#layer"/><path fill="url(#hatch)" d="m131 0 109-61 109 61-109 61Z"/></g>
-<path stroke-width="2" d="M172 243 70 302H29m286-57 101 57h39M165 171 65 115H22m293 56 100-56h38"/>
-<g transform="translate(0 194)"><use href="#layer"/><path d="m130 0 110 60L350 0 240-60Z" fill="#dbe9ff"/><path d="m163 0 77 41L317 0 240-41Z" fill="url(#hatch)"/></g>
-<g transform="translate(0 115)"><use href="#layer"/><g transform="matrix(1 .56 -1 .56 240 113)" fill="#2053d3"><path transform="translate(-101 -101)" d="M-16-56h32v40h40v32H16v40h-32V16h-40v-32h40Z"/></g></g>
-<use href="#node" x="29" y="302"/><use href="#node" x="455" y="302"/><use href="#node" x="22" y="115"/><use href="#node" x="453" y="115"/>
-<path d="M11 33V13h20m418 0h20v20M11 367v20h20m418 0h20v-20" stroke-width="2"/>
+<pattern id="dot" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#bdcbe5" stroke="none"/></pattern>
+<pattern id="vent" width="6" height="4" patternUnits="userSpaceOnUse"><path d="M0 0V4"/></pattern>
+<g id="unit">
+<path fill="#dee9ff" d="M90 0 215-68 390-7 265 62Z"/>
+<path fill="#f7faff" d="M90 0 265 62V109L90 47Z"/>
+<path fill="#93b4ff" d="m265 62 125-69v46l-125 70Z"/>
+<g transform="matrix(1 .355 0 1 90 0)"><rect x="15" y="12" width="90" height="23" rx="3" fill="url(#vent)"/><circle cx="146" cy="23" r="6" fill="#184ddd"/><circle cx="126" cy="23" r="3"/></g>
+<g transform="matrix(1 -.55 0 1 265 62)"><rect x="16" y="13" width="94" height="19" fill="url(#vent)"/></g>
+</g>
+<g id="port"><circle r="8" fill="#fff"/><circle r="3" fill="#1746ba"/></g>
+</defs>
+<path d="M0 0H480V400H0Z" fill="url(#dot)" stroke="none"/>
+<g stroke-width="2"><path d="M146 220 31 285v54m304-84 101 35v52M159 133 46 94V55m269 69 117-65V26"/></g>
+<use href="#port" x="31" y="339"/><use href="#port" x="436" y="342"/><use href="#port" x="46" y="55"/><use href="#port" x="432" y="26"/>
+<path d="m90 280 175 62 125-69v19l-125 69L90 299Z" fill="#b6cdff" stroke="none"/>
+<use href="#unit" y="231"/><use href="#unit" y="164"/><use href="#unit" y="97"/>
+<g transform="matrix(1 .355 -1 .55 240 94)" stroke-width="4"><rect x="-54" y="-37" width="108" height="74" rx="8" fill="#fff"/><path d="m-53-35 53 45 53-45m0 70L14-2M-53 35l39-37"/></g>
 </svg>

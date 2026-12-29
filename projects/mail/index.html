@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mail server operations | Mehedi Hossain</title>
+  <meta name="description" content="Let’s Encrypt renewed the certificate. Why is the mail server still serving the old one?">
+  <link rel="canonical" href="https://mehedihossain95.github.io/projects/mail/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mail server operations | Mehedi Hossain">
+  <meta property="og:description" content="Let’s Encrypt renewed the certificate. Why is the mail server still serving the old one?">
+  <meta property="og:url" content="https://mehedihossain95.github.io/projects/mail/">
+  <meta property="og:image" content="https://mehedihossain95.github.io/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+
+</head>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/" aria-label="Mehedi Hossain home"><img src="/assets/mark.svg" alt="" width="40" height="40"><span>Mehedi Hossain</span></a>
+    <nav aria-label="Main">
+      <a href="/#projects">Work</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <a href="/#projects">← Back to my work</a>
+      <p class="eyebrow">Carbonio / Zimbra · Field notes</p>
+      <h1>Mail server operations</h1>
+      <p class="lede">Renewal succeeded. Deployment didn’t.</p>
+      <p>A certificate can be valid on disk while the mail service keeps presenting the previous one. My notes cover a specific failure in Carbonio and Zimbra. The deployment tool could not validate the issuer chain.</p>
+      <h2>My approach</h2>
+      <p>I separated the renewal job from the deployment step. This makes it possible to identify which part failed before changing a running service.</p>
+      <ol>
+        <li><strong>Renewal.</strong> Check which certificate Certbot issued and its expiry date.</li>
+        <li><strong>Validation.</strong> Identify the issuer and check what the deployment tool expects in the chain.</li>
+        <li><strong>Delivery.</strong> Compare the certificate presented by the service with the one that was renewed.</li>
+      </ol>
+      <h2>What I learned</h2>
+      <p>The date on a file only describes that file. The certificate that a client receives is the useful test of a renewal job.</p>
+      <p>I wrote down the manual recovery steps alongside the renewal automation so that the next failure has a starting point.</p>
+      <a href="https://github.com/MehediHossain95/Zextras-Carbonio-Zimbra-Let-s-Encrypt-Certificate-Deployment-Automation-Fix">Read the full guide on GitHub ↗</a>
+      <div class="actions"><a href="/projects/linux/">Next · Linux disk expansion →</a></div>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Mehedi Hossain</span>
+    <a href="https://github.com/MehediHossain95">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/mehedi95/">LinkedIn ↗</a>
+  </footer>
+</body>
+</html>

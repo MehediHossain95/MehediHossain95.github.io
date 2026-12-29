@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docker volumes | Mehedi Hossain</title>
+  <meta name="description" content="Why changing a file on your laptop can change what a running container sees.">
+  <link rel="canonical" href="https://mehedihossain95.github.io/projects/docker/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Docker volumes | Mehedi Hossain">
+  <meta property="og:description" content="Why changing a file on your laptop can change what a running container sees.">
+  <meta property="og:url" content="https://mehedihossain95.github.io/projects/docker/">
+  <meta property="og:image" content="https://mehedihossain95.github.io/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+
+</head>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/" aria-label="Mehedi Hossain home"><img src="/assets/mark.svg" alt="" width="40" height="40"><span>Mehedi Hossain</span></a>
+    <nav aria-label="Main">
+      <a href="/#projects">Work</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <a href="/#projects">← Back to my work</a>
+      <p class="eyebrow">Containers / development · Field notes</p>
+      <h1>Docker volumes</h1>
+      <p class="lede">Why did my files disappear inside the container?</p>
+      <p>Mounting a host directory over a directory in an image hides the original contents at that path. If the host directory is empty, it can look as if the build lost files.</p>
+      <h2>My approach</h2>
+      <p>I wrote a small demonstration that separates the files baked into an image from the files exposed through a mount.</p>
+      <ol>
+        <li><strong>Image.</strong> Inspect the directory in a fresh container without the mount.</li>
+        <li><strong>Bind mount.</strong> Compare that view with a container using the host directory at the same path.</li>
+        <li><strong>Named volume.</strong> Look at the lifecycle of data that Docker manages separately from an individual container.</li>
+      </ol>
+      <h2>What I learned</h2>
+      <p>For local editing I want the container to see the same source tree as my editor. For application data I want to know what survives when a container is replaced.</p>
+      <p>The examples in the repository walk through those differences using files you can inspect directly.</p>
+      <a href="https://github.com/MehediHossain95/docker-volumes-guide">Read the full guide on GitHub ↗</a>
+      <div class="actions"><a href="/projects/zain-hms/">Next · ZAIN HMS →</a></div>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Mehedi Hossain</span>
+    <a href="https://github.com/MehediHossain95">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/mehedi95/">LinkedIn ↗</a>
+  </footer>
+</body>
+</html>

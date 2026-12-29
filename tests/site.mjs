@@ -7,7 +7,7 @@ const browser = await chromium.launch();
 const server = await serve();
 const errors = [];
 try {
-  const paths = ['/', '/404.html', '/projects/zain-hms/', '/projects/ai-copilot/', '/projects/dhakacart/'];
+  const paths = ['/', '/404.html', '/projects/mail/', '/projects/linux/', '/projects/docker/', '/projects/zain-hms/', '/projects/ai-copilot/', '/projects/dhakacart/'];
   for (const width of [320, 1280]) {
     const context = await browser.newContext({viewport:{width,height:850},reducedMotion:'reduce'});
     const page = await context.newPage();

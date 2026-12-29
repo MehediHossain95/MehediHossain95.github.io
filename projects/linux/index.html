@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linux disk expansion | Mehedi Hossain</title>
+  <meta name="description" content="A virtual disk gets bigger, but the filesystem still reports the same amount of free space.">
+  <link rel="canonical" href="https://mehedihossain95.github.io/projects/linux/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Linux disk expansion | Mehedi Hossain">
+  <meta property="og:description" content="A virtual disk gets bigger, but the filesystem still reports the same amount of free space.">
+  <meta property="og:url" content="https://mehedihossain95.github.io/projects/linux/">
+  <meta property="og:image" content="https://mehedihossain95.github.io/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+
+</head>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/" aria-label="Mehedi Hossain home"><img src="/assets/mark.svg" alt="" width="40" height="40"><span>Mehedi Hossain</span></a>
+    <nav aria-label="Main">
+      <a href="/#projects">Work</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <a href="/#projects">← Back to my work</a>
+      <p class="eyebrow">Systems / storage · Field notes</p>
+      <h1>Linux disk expansion</h1>
+      <p class="lede">Where did the extra space go?</p>
+      <p>A disk resize can look complete in a cloud console while the operating system still shows the original capacity. My guide compares cloud instances, virtual machines and physical servers.</p>
+      <h2>My approach</h2>
+      <p>I start by drawing the path from the disk to the mount point. A plain partition and a logical volume have different layers in between.</p>
+      <ol>
+        <li><strong>Device.</strong> Check the size reported by the operating system against the size provisioned by the host.</li>
+        <li><strong>Allocation.</strong> Identify the partition and any volume manager between the device and the filesystem.</li>
+        <li><strong>Filesystem.</strong> Check the mounted filesystem and confirm the capacity available to the application.</li>
+      </ol>
+      <h2>What I learned</h2>
+      <p>The useful question is which layer still shows the old size. Answering that first avoids applying instructions written for a different storage layout.</p>
+      <p>The guide includes separate paths for physical and virtual storage, plus verification steps.</p>
+      <a href="https://github.com/MehediHossain95/Linux">Read the full guide on GitHub ↗</a>
+      <div class="actions"><a href="/projects/docker/">Next · Docker volumes →</a></div>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Mehedi Hossain</span>
+    <a href="https://github.com/MehediHossain95">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/mehedi95/">LinkedIn ↗</a>
+  </footer>
+</body>
+</html>
