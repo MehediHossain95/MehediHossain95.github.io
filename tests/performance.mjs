@@ -10,6 +10,9 @@ const browser = await launch({
 const server = await serve();
 try {
   const {lhr} = await lighthouse(server.origin,{port:browser.port,logLevel:'error',output:'json'});
+  for (const metric of ['first-contentful-paint','largest-contentful-paint','total-blocking-time','cumulative-layout-shift','speed-index']) {
+    console.log(metric,lhr.audits[metric].displayValue);
+  }
   for (const name of ['performance','accessibility','best-practices','seo']) {
     const score = lhr.categories[name].score;
     console.log(name,score);

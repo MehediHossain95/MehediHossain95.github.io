@@ -7,7 +7,7 @@ const browser = await chromium.launch();
 const server = await serve();
 const errors = [];
 try {
-  const paths = ['/', '/404.html', '/projects/mail/', '/projects/linux/', '/projects/docker/', '/projects/zain-hms/', '/projects/ai-copilot/', '/projects/dhakacart/'];
+  const paths = ['/', '/404.html', '/training.html', '/projects/monitoring/', '/projects/mail/', '/projects/linux/', '/projects/docker/', '/projects/zain-hms/', '/projects/ai-copilot/', '/projects/dhakacart/'];
   for (const width of [320, 1280]) {
     const context = await browser.newContext({viewport:{width,height:850},reducedMotion:'reduce'});
     const page = await context.newPage();
@@ -42,8 +42,12 @@ try {
     await page.goto(server.origin);
     await page.keyboard.press('Tab');
     assert.equal(await page.locator(':focus').getAttribute('href'),'#main');
+    assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
     await page.locator('#theme').click();
     await page.locator('.card').first().click();
+    assert.equal(await page.locator('html').getAttribute('data-theme'),'light');
+    await page.locator('#theme').click();
+    await page.locator('a[href="/#projects"]').last().click();
     assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
     await context.close();
     console.log(width,'px checked');

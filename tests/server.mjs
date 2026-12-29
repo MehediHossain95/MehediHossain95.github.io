@@ -2,7 +2,7 @@ import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
 import {once} from 'node:events';
 
-const types = {woff2:'font/woff2',html:'text/html',css:'text/css',js:'text/javascript',svg:'image/svg+xml',png:'image/png',xml:'application/xml',txt:'text/plain'};
+const types = {woff2:'font/woff2',html:'text/html',css:'text/css',js:'text/javascript',svg:'image/svg+xml',png:'image/png',webp:'image/webp',xml:'application/xml',txt:'text/plain'};
 
 export async function serve() {
   const server = createServer(async (request,response) => {

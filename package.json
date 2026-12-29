@@ -3,20 +3,23 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "lint": "html-validate *.html projects/*/index.html && eslint script.js tests/*.mjs && stylelint styles.css",
+    "build": "node tests/build.mjs",
+    "lint": "html-validate *.html projects/*/index.html && eslint script.js service-worker.js src/*.js tests/*.mjs && stylelint styles.css",
     "test": "node tests/site.mjs",
     "performance": "node tests/performance.mjs",
-    "verify": "npm run lint && npm test && npm run performance"
+    "verify": "node tests/build.mjs --check && npm run lint && npm test && npm run performance"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
     "@eslint/js": "10.0.1",
     "chrome-launcher": "1.2.3",
+    "esbuild": "0.28.2",
     "eslint": "10.17.0",
     "html-validate": "11.30.0",
     "lighthouse": "13.9.1",
     "playwright": "1.66.1",
     "stylelint": "18.3.0",
-    "stylelint-config-standard": "41.1.0"
+    "stylelint-config-standard": "41.1.0",
+    "three": "0.188.0"
   }
 }
