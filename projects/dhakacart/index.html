@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DhakaCart | Mehedi Hossain</title>
+  <meta name="description" content="Moving an e-commerce reliability exercise from a single machine to a repeatable, automated deployment.">
+  <link rel="canonical" href="https://mehedihossain95.github.io/projects/dhakacart/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DhakaCart | Mehedi Hossain">
+  <meta property="og:description" content="Moving an e-commerce reliability exercise from a single machine to a repeatable, automated deployment.">
+  <meta property="og:url" content="https://mehedihossain95.github.io/projects/dhakacart/">
+  <meta property="og:image" content="https://mehedihossain95.github.io/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+
+</head>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/" aria-label="Mehedi Hossain home"><img src="/assets/mark.svg" alt="" width="40" height="40"><span>Mehedi Hossain</span></a>
+    <nav aria-label="Main">
+      <a href="/#projects">Work</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <a href="/#projects">← Selected work</a>
+      <p class="eyebrow">03 / Cloud reliability · Public project</p>
+      <h1>DhakaCart</h1>
+      <p class="lede">Can we rebuild the shop from the repository?</p>
+      <p>The challenge starts with an online shop dependent on a single machine and manual deployments. The first priority is making the infrastructure and release process repeatable.</p>
+      <h2>My approach</h2>
+      <p>I used the project to bring infrastructure configuration, container definitions and a CI workflow together. The repository documents a reverse proxy in front of a React storefront and a Node.js API.</p>
+      <ol>
+        <li><strong>Provision</strong> Describe cloud resources in Terraform so changes can be reviewed.</li>
+        <li><strong>Package</strong> Use Docker Compose to describe how the frontend and backend run together.</li>
+        <li><strong>Validate</strong> Use GitHub Actions to check changes and leave a record of each run.</li>
+      </ol>
+      <h2>What I learned</h2>
+      <p>A repeatable deployment still has failure modes. A single host needs a recovery plan, even when every container has a restart policy.</p>
+      <p>The public repository contains the deployment definitions and workflow history. Capacity and uptime targets would need separate load tests and monitoring to substantiate them.</p>
+      <a href="https://github.com/MehediHossain95/DhakaCart-E-Commerce-Reliability-Challenge">View source on GitHub ↗</a>
+      <div class="actions"><a href="/projects/zain-hms/">Next project · ZAIN HMS →</a></div>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Mehedi Hossain</span>
+    <a href="https://github.com/MehediHossain95">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/mehedi95/">LinkedIn ↗</a>
+  </footer>
+</body>
+</html>

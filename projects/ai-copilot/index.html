@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZAIN AI Copilot | Mehedi Hossain</title>
+  <meta name="description" content="Connecting a streaming assistant to hospital workflows while keeping access decisions in the application.">
+  <link rel="canonical" href="https://mehedihossain95.github.io/projects/ai-copilot/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ZAIN AI Copilot | Mehedi Hossain">
+  <meta property="og:description" content="Connecting a streaming assistant to hospital workflows while keeping access decisions in the application.">
+  <meta property="og:url" content="https://mehedihossain95.github.io/projects/ai-copilot/">
+  <meta property="og:image" content="https://mehedihossain95.github.io/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+
+</head>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/" aria-label="Mehedi Hossain home"><img src="/assets/mark.svg" alt="" width="40" height="40"><span>Mehedi Hossain</span></a>
+    <nav aria-label="Main">
+      <a href="/#projects">Work</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <a href="/#projects">← Selected work</a>
+      <p class="eyebrow">02 / Applied AI · Private project</p>
+      <h1>ZAIN AI Copilot</h1>
+      <p class="lede">When is a streamed answer final?</p>
+      <p>A hospital assistant can stream text, call a tool, then return a revised answer. A chat interface that appends every event can show two versions of the same response or lose a safety warning.</p>
+      <h2>My approach</h2>
+      <p>My focus is the boundary between the assistant and the hospital application. The application owns identity, access checks and what each viewer can see. The AI service coordinates the specialised steps.</p>
+      <ol>
+        <li><strong>Authorise</strong> Resolve the user’s permitted context before a clinical tool can act.</li>
+        <li><strong>Stream</strong> Update one temporary message as text arrives. A tool-only step should leave no empty bubble.</li>
+        <li><strong>Reconcile</strong> Replace the temporary message with the final response and present the safety state separately.</li>
+      </ol>
+      <h2>What I learned</h2>
+      <p>A finished stream tells us that text has stopped arriving. Clinical sign-off is a separate action by an authorised person.</p>
+      <p>Key review cases include a final response with no streamed text, an interrupted connection and a degraded safety check. These are software behaviours, not evidence of clinical accuracy.</p>
+      <small>Public design summary. The source code and operational data are private.</small>
+      <div class="actions"><a href="/projects/dhakacart/">Next project · DhakaCart →</a></div>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Mehedi Hossain</span>
+    <a href="https://github.com/MehediHossain95">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/mehedi95/">LinkedIn ↗</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZAIN HMS | Mehedi Hossain</title>
+  <meta name="description" content="Keeping patient records separate across hospital branches, even when a clinician switches sessions quickly.">
+  <link rel="canonical" href="https://mehedihossain95.github.io/projects/zain-hms/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ZAIN HMS | Mehedi Hossain">
+  <meta property="og:description" content="Keeping patient records separate across hospital branches, even when a clinician switches sessions quickly.">
+  <meta property="og:url" content="https://mehedihossain95.github.io/projects/zain-hms/">
+  <meta property="og:image" content="https://mehedihossain95.github.io/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+
+</head>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/" aria-label="Mehedi Hossain home"><img src="/assets/mark.svg" alt="" width="40" height="40"><span>Mehedi Hossain</span></a>
+    <nav aria-label="Main">
+      <a href="/#projects">Work</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <a href="/#projects">← Selected work</a>
+      <p class="eyebrow">01 / Healthcare systems · Private project</p>
+      <h1>ZAIN HMS</h1>
+      <p class="lede">Which patient does this response belong to?</p>
+      <p>A clinician opens one session and immediately selects another. The first request can finish last. If the screen accepts both responses, one patient’s name can appear above someone else’s history.</p>
+      <h2>My approach</h2>
+      <p>I worked on the session detail boundary and the dashboard that consumes it. The server checks whether the caller can view the session before requesting its audit history. It also limits which fields are returned to that viewer.</p>
+      <ol>
+        <li><strong>Select</strong> Clear the previous details and cancel the outstanding request.</li>
+        <li><strong>Verify</strong> Match the returning audit data to the requested session. Reject malformed rows.</li>
+        <li><strong>Display</strong> Render only the latest selection. Show safety warnings next to the relevant decision.</li>
+      </ol>
+      <h2>What I learned</h2>
+      <p>An empty audit trail and an unavailable audit service mean different things. The dashboard needs an explicit retry path so a clinician can tell the difference.</p>
+      <p>I tested out-of-order replies, mismatched sessions, restricted model fields and retries. A browser test with synthetic sessions covered the English and Portuguese interfaces.</p>
+      <small>Public design summary. The source code and operational data are private.</small>
+      <div class="actions"><a href="/projects/ai-copilot/">Next project · ZAIN AI Copilot →</a></div>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Mehedi Hossain</span>
+    <a href="https://github.com/MehediHossain95">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/mehedi95/">LinkedIn ↗</a>
+  </footer>
+</body>
+</html>
