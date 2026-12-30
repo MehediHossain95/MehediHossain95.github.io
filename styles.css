@@ -291,6 +291,38 @@ footer { border-top: 1px solid var(--line); }
 .activity-title h3, .contributions h3 { color: var(--text); }
 .activity h4 { font-size: 1.17rem; font-weight: 550; letter-spacing: -.025em; margin: 0 0 18px; }
 
+.monthly-bars, .project-names {
+  display: grid;
+  list-style: none;
+  padding: 0;
+  gap: 12px;
+  font: .9rem var(--mono);
+  color: var(--copy);
+}
+.monthly-bars { grid-template-columns: repeat(12, 1fr); margin: 28px 0 36px; }
+.monthly-bars li { text-align: center; }
+
+.monthly-bars svg {
+  display: block;
+  width: 72%;
+  height: 128px;
+  margin: 8px auto;
+  fill: var(--accent);
+  background: var(--line);
+  border-radius: 3px;
+}
+.project-names { grid-template-columns: repeat(auto-fit, minmax(min(100%, 28ch), 1fr)); }
+.project-names li { border-top: 1px solid var(--line); padding-top: 10px; overflow-wrap: anywhere; }
+
+@media (width <= 900px) {
+  .monthly-bars { grid-template-columns: repeat(6, 1fr); gap: 18px 4px; font-size: .78rem; }
+  .monthly-bars svg { height: 92px; }
+}
+
+@media (width <= 380px) {
+  .monthly-bars { grid-template-columns: repeat(4, 1fr); }
+}
+
 .activity dl {
   display: grid;
   grid-template-columns: repeat(4,1fr);
