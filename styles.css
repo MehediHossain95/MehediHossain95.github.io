@@ -301,6 +301,7 @@ footer { border-top: 1px solid var(--line); }
 }
 .monthly-bars { grid-template-columns: repeat(12, 1fr); margin: 28px 0 36px; }
 .monthly-bars li { text-align: center; }
+
 .monthly-bars svg {
   display: block;
   width: 72%;
@@ -312,11 +313,13 @@ footer { border-top: 1px solid var(--line); }
 }
 .project-names { grid-template-columns: repeat(auto-fit, minmax(min(100%, 28ch), 1fr)); }
 .project-names li { border-top: 1px solid var(--line); padding-top: 10px; overflow-wrap: anywhere; }
-@media (max-width: 900px) {
+
+@media (width <= 900px) {
   .monthly-bars { grid-template-columns: repeat(6, 1fr); gap: 18px 4px; font-size: .78rem; }
   .monthly-bars svg { height: 92px; }
 }
-@media (max-width: 380px) {
+
+@media (width <= 380px) {
   .monthly-bars { grid-template-columns: repeat(4, 1fr); }
 }
 
