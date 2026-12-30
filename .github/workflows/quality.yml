@@ -31,6 +31,9 @@ jobs:
             echo "::warning::Using the checked-in public activity snapshot"
             git restore -- index.html
           fi
+          if ! node tests/contributions.mjs; then
+            echo "::warning::Using the checked-in contribution totals"
+          fi
       - run: npm run verify
       - name: Package public files only
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
