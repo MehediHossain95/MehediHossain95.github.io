@@ -1,9 +1,10 @@
 // Cache only this site's public pages and assets. Never cache query strings or form data.
 const prefix='mh-portfolio-';
-const version=prefix+'20261229.1';
+const version=prefix+'20261230.1';
 const pages=["/","/training.html","/projects/monitoring/","/projects/dhakacart/","/projects/mail/","/projects/linux/","/projects/docker/","/projects/zain-hms/","/projects/ai-copilot/"];
 const core=["/styles.css","/script.js","/assets/fonts/geist.woff2","/assets/fonts/mono.woff2","/assets/fonts/pixel.woff2","/assets/mark.svg","/assets/robot-560.webp","/assets/mehedi-640.webp","/assets/monitoring.svg","/assets/dhakacart.svg","/assets/mail.svg","/assets/zain-hms.svg","/assets/ai-copilot.svg"];
-const allowed=new Set([...pages,...core]);
+const icons=["/assets/security.svg","/assets/network.svg","/assets/cloud.svg","/assets/code.svg"];
+const allowed=new Set([...pages,...core,...icons]);
 
 self.addEventListener('install', event=>{
   event.waitUntil(caches.open(version).then(cache=>cache.addAll([...allowed])));

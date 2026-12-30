@@ -218,6 +218,111 @@ footer { border-top: 1px solid var(--line); }
 .trail { justify-content: space-between; min-height: 100px; }
 .trail span { color: var(--muted); }
 .trail .top { justify-content: center; border: 1px solid var(--edge); }
+.toolset { min-width: 0; }
+.toolset img { width: auto; max-height: 40px; margin-bottom: 14px; }
+.workflows { margin-top: clamp(42px,6vw,84px); }
+.workflows h3 { margin-bottom: 1em; }
+
+.workflows a {
+  display: grid;
+  grid-template-columns: 1.2fr repeat(3,1fr);
+  gap: clamp(24px,4vw,64px);
+  padding-block: 20px;
+  border-top: 1px solid var(--line);
+  align-items: center;
+}
+.workflows strong { display: flex; align-items: center; gap: 12px; font-weight: 540; }
+.workflows svg { color: var(--accent); }
+
+.workflows span {
+  position: relative;
+  text-align: center;
+  font: .9rem/1.45 var(--mono);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 12px 6px;
+  background: var(--wash);
+}
+
+.workflows :where(span) + span::before {
+  content: "→";
+  position: absolute;
+  right: 100%;
+  width: clamp(24px,4vw,64px);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-size: 1.25rem;
+}
+.workflows :where(a:hover,a:focus-visible) span { border-color: var(--edge); }
+#github { row-gap: 32px; }
+.contributions, .activity { grid-column: 1 / -1; min-width: 0; }
+
+.contributions {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+  padding-top: 36px;
+  border-top: 1px solid var(--line);
+}
+.contributions p { margin-top: 8px; }
+
+.contributions strong, .activity dd {
+  font-weight: 550;
+  font-size: clamp(1.65rem,3vw,2.75rem);
+  line-height: 1.2;
+  letter-spacing: -.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  display: block;
+  margin: 0 0 5px;
+}
+.contributions :where(:last-child) strong { color: var(--accent); }
+.contributions > div, .activity dt, .range, .activity-title span { color: var(--copy); font-size: .94rem; }
+
+.activity {
+  padding: clamp(16px,3.5vw,48px);
+  background: var(--wash);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.activity-title, .range { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.activity-title h3, .contributions h3 { color: var(--text); }
+.activity h4 { font-size: 1.17rem; font-weight: 550; letter-spacing: -.025em; margin: 0 0 18px; }
+
+.activity dl {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 18px;
+  padding-block: 24px;
+  margin: 24px 0 28px;
+  border-block: 1px solid var(--line);
+}
+.activity dl div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.charts { display: grid; grid-template-columns: 1.8fr 1fr; gap: 6%; margin-bottom: 36px; }
+.charts svg { width: 100%; font: 17px var(--mono); fill: var(--copy); }
+.charts .busy { fill: var(--accent); }
+.charts .quiet { fill: var(--edge); opacity: .56; }
+.charts ul { list-style: none; padding: 0; }
+.charts li { display: grid; grid-template-columns: 1.2fr 1fr 2ch; align-items: center; gap: 12px; font-size: .97rem; padding-block: 5px; }
+.charts b { text-align: right; font: .9rem var(--mono); }
+.charts .meter { height: 8px; border-radius: 2px; background: var(--line); fill: var(--accent); }
+
+.history {
+  background: repeating-linear-gradient(to right,var(--line) 0 1px,transparent 1px 8.333%);
+  border-bottom: 1px solid var(--line);
+}
+.history svg { width: 100%; height: clamp(96px,9vw,138px); color: var(--accent); fill: currentcolor; }
+.range { margin-top: 8px; font: .84rem var(--mono); }
+.activity details { border-bottom: 0; margin-top: 28px; border-top: 1px solid var(--line); }
+.activity summary { padding-bottom: 4px; font-size: 1rem; }
+.activity details p { max-width: 72ch; }
+.activity table { width: 100%; border-collapse: collapse; font: .9rem/1.8 var(--mono); text-align: right; }
+.activity caption { margin: 20px 0 8px; text-align: left; font-weight: 600; }
+.activity tr { border-bottom: 1px solid var(--line); }
+.activity tr > :first-child { text-align: left; }
+
 .reading, .archive { padding-block: var(--space); }
 .reading article { width: min(100%,77ch); margin: auto; }
 .reading :where(article) > a { padding-block: .5em; }
@@ -255,7 +360,7 @@ footer { border-top: 1px solid var(--line); }
   .actions { gap: 11px; }
   .instrument::before { inset-inline: -8%; }
   .discipline { grid-template-columns: 34px 1fr 1.5fr; gap: 14px 24px; }
-  .discipline .tools { grid-column: 3; }
+  .discipline .toolset { grid-column: 3; }
   .flow { flex-direction: column; gap: 2px; font-size: 0; }
   .flow span { font-size: .78rem; }
   .flow span + span::before { content: "→ "; color: var(--accent); }
@@ -292,7 +397,7 @@ footer { border-top: 1px solid var(--line); }
   .photo { width: min(100%,454px); aspect-ratio: 1.2; }
   .photo img { width: 122%; left: -6%; bottom: -26%; }
   .discipline { grid-template-columns: 28px 1fr; gap: 15px; }
-  .discipline p, .discipline .tools { grid-column: 1/-1; }
+  .discipline p, .discipline .toolset { grid-column: 1/-1; }
   .glyph svg { width: 24px; height: 24px; }
   .preview { display: none; }
   .card { padding-block: 24px; gap: 10px; }
@@ -331,6 +436,25 @@ footer { border-top: 1px solid var(--line); }
   .btn svg { width: 15px; }
   .intro h1 { font-size: 14.6vw; }
   .trail nav { font-size: .89rem; }
+}
+
+@media (width <= 1050px) {
+  .workflows a { grid-template-columns: repeat(3,1fr); row-gap: 14px; }
+  .workflows strong { grid-column: 1/-1; }
+  .charts { grid-template-columns: 1.45fr 1fr; gap: 28px; }
+}
+
+@media (width <= 760px) {
+  .charts { grid-template-columns: 1fr; }
+  .contributions, .activity dl { grid-template-columns: repeat(2,1fr); }
+  .contributions > :first-child { grid-column: 1/-1; }
+  .charts svg { font-size: 19px; }
+  .toolset img { max-height: 36px; }
+}
+
+@media (width <= 565px) {
+  .workflows a { grid-template-columns: 1fr; gap: 21px; }
+  .workflows :where(span) + span::before { content: "↓"; right: 50%; top: -11px; transform: translate(50%,-50%); }
 }
 
 @media (prefers-reduced-motion: no-preference) {

@@ -93,25 +93,37 @@
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2 3 6v5q0 6 9 11 9-5 9-11V6Z"/><path d="m8 12 3 3 5-6"/></svg></span>
             <h3>Security operations</h3>
             <p>I follow alerts across email, endpoints and network traffic, investigate suspicious activity and document the response.</p>
-            <p class="tools">Microsoft Sentinel · Defender XDR · Splunk · Elastic Stack · Wireshark · Tenable</p>
+            <div class="toolset">
+              <img src="/assets/security.svg" width="282" height="50" alt="Splunk, Elastic Stack, Wireshark, Fortinet and OPNsense" loading="lazy">
+              <p class="tools">Microsoft Sentinel · Defender XDR · Splunk · Elastic Stack · Wireshark · Tenable</p>
+            </div>
           </div>
           <div class="discipline">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 3h6v5H9zM2 16h6v5H2zM16 16h6v5h-6zM12 8v4m-7 4v-4h14v4"/></svg></span>
             <h3>Networks &amp; infrastructure</h3>
             <p>I configure firewalls, routing, segmentation and VPNs. My server work includes Linux, Microsoft 365, mail gateways and backups.</p>
-            <p class="tools">Fortinet · Cisco · OPNsense · MikroTik · Barracuda · IPsec · Nginx</p>
+            <div class="toolset">
+              <img src="/assets/network.svg" width="224" height="50" alt="Cisco, MikroTik, Linux and Nginx" loading="lazy">
+              <p class="tools">Fortinet · Cisco · OPNsense · MikroTik · Barracuda · IPsec · Nginx</p>
+            </div>
           </div>
           <div class="discipline">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m3 7 9-5 9 5-9 5zM3 12l9 5 9-5m-18 5 9 5 9-5"/></svg></span>
             <h3>DevOps &amp; automation</h3>
             <p>I write repeatable deployment workflows and use health checks, metrics and logs to investigate failed releases.</p>
-            <p class="tools">AWS · Azure · Docker · Kubernetes · Terraform · Ansible · Jenkins · Prometheus · Grafana</p>
+            <div class="toolset">
+              <img src="/assets/cloud.svg" width="572" height="50" alt="AWS, Azure, Terraform, Ansible, Docker, Kubernetes, Jenkins, GitHub Actions, Prometheus and Grafana" loading="lazy">
+              <p class="tools">AWS · Azure · Docker · Kubernetes · Terraform · Ansible · Jenkins · Prometheus · Grafana</p>
+            </div>
           </div>
           <div class="discipline">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m7 6-5 6 5 6m10-12 5 6-5 6M14 3l-4 18"/></svg></span>
             <h3>Software engineering</h3>
             <p>I develop web applications and APIs, from access checks in the service layer to how a browser handles a late response.</p>
-            <p class="tools">Python · Django · Flask · REST · PostgreSQL · JavaScript · GitHub Actions</p>
+            <div class="toolset">
+              <img src="/assets/code.svg" width="340" height="50" alt="Python, Django, Flask, PostgreSQL, JavaScript and Bash" loading="lazy">
+              <p class="tools">Python · Django · Flask · REST · PostgreSQL · JavaScript · GitHub Actions</p>
+            </div>
           </div>
         </div>
       </section>
@@ -130,8 +142,8 @@
             <a class="card" href="/projects/dhakacart/" data-preview="dhakacart" data-flow="Terraform|AWS &amp; Nginx|Shop &amp; API">
               <div><span class="eyebrow">AWS / Terraform / Docker</span><h3>DhakaCart</h3><p>Rebuilding a shop from versioned infrastructure and container definitions.</p></div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
             </a>
-            <a class="card" href="/projects/mail/" data-preview="mail" data-flow="Certbot|Chain check|Mail service">
-              <div><span class="eyebrow">Bash / Certbot / Zimbra</span><h3>Certificate automation</h3><p>The certificate renewed on disk. The mail server kept presenting the old one.</p></div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+            <a class="card" href="/projects/mail/" data-preview="mail" data-flow="Server setup|Mail services|TLS renewal">
+              <div><span class="eyebrow">Bash / Certbot / Zimbra</span><h3>Mail server installation &amp; operations</h3><p>I installed the full mail server and automated certificate deployment. The certificate renewed on disk. The mail server kept presenting the old one.</p></div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
             </a>
             <a class="card" href="/projects/zain-hms/" data-preview="zain-hms" data-flow="Session|Access check|Chart">
               <div><span class="eyebrow">Healthcare / Access control</span><h3>ZAIN HMS</h3><p>Keeping the right patient on screen when requests finish out of order.</p></div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
@@ -140,6 +152,21 @@
               <div><span class="eyebrow">Applied AI / Review</span><h3>ZAIN AI Copilot</h3><p>Reconciling a streamed reply with its final answer and safety checks.</p></div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
             </a>
           </div>
+        </div>
+        <div class="workflows">
+          <h3>Project workflows</h3>
+          <a href="/projects/monitoring/">
+            <strong><svg width="28" height="30" viewBox="0 0 28 30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M1 13h6l4-10 6 20 4-10h6"/></svg>Monitoring lab</strong>
+            <span>Capture traffic</span><span>Index events</span><span>Investigate alerts</span>
+          </a>
+          <a href="/projects/dhakacart/">
+            <strong><svg width="28" height="30" viewBox="0 0 28 30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M14 1 26 8v13l-12 7-12-7V8ZM2 8l12 7 12-7M14 15v13"/></svg>DhakaCart</strong>
+            <span>Provision on AWS</span><span>Run containers</span><span>Route via Nginx</span>
+          </a>
+          <a href="/projects/mail/">
+            <strong><svg width="28" height="30" viewBox="0 0 28 30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M1 5h26v18H1ZM2 6l12 10L26 6"/></svg>Mail server</strong>
+            <span>Install the server</span><span>Start mail services</span><span>Automate TLS</span>
+          </a>
         </div>
       </section>
       <section id="experience" class="band">
@@ -243,6 +270,27 @@
           <a href="https://github.com/MehediHossain95/docker-volumes-guide">Docker volumes guide <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
           <a class="text-link" href="https://github.com/MehediHossain95">View all repositories and activity <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
         </div>
+        <div class="contributions">
+          <div><h3>GitHub contributions</h3><p>1 Jan – 29 Dec 2026 · All projects</p></div>
+          <div><strong>3,719</strong> Total contributions</div>
+          <div><strong>3,644</strong> Private or restricted</div>
+        </div>
+        <!-- activity:start -->
+        <div class="activity">
+        <div class="activity-title"><h3>Selected public projects</h3><span>Latest commit · Dec 29, 2026</span></div>
+        <dl><div><dt>Commits</dt><dd>69</dd></div><div><dt>Projects</dt><dd>8</dd></div><div><dt>Active days</dt><dd>18</dd></div><div><dt>Peak in one day</dt><dd>23</dd></div></dl>
+        <div class="charts">
+        <div><h4>Monthly activity</h4><svg viewBox="0 0 582 232" aria-hidden="true"><g text-anchor="end"><text x="105" y="84">2024</text><text x="78" y="133">2025</text><text x="51" y="182">2026</text></g><g text-anchor="middle"><text x="95" y="221">Jan</text><text x="131" y="221">Feb</text><text x="167" y="221">Mar</text><text x="203" y="221">Apr</text><text x="239" y="221">May</text><text x="275" y="221">Jun</text><text x="311" y="221">Jul</text><text x="347" y="221">Aug</text><text x="383" y="221">Sep</text><text x="419" y="221">Oct</text><text x="455" y="221">Nov</text><text x="491" y="221">Dec</text></g><g class="quiet" transform="translate(143 62)"><title>Jan 2024 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(179 62)"><title>Feb 2024 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(215 62)"><title>Mar 2024 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(251 62)"><title>Apr 2024 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(287 62)"><title>May 2024 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(323 62)"><title>Jun 2024 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="busy" transform="translate(359 40)"><title>Jul 2024 · 7 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v26h-32Z"/><path opacity=".4" d="M12 28l20-28v26l-20 28Z"/></g><g class="quiet" transform="translate(395 62)"><title>Aug 2024 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(431 62)"><title>Sep 2024 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="busy" transform="translate(467 46)"><title>Oct 2024 · 3 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v20h-32Z"/><path opacity=".4" d="M12 28l20-28v20l-20 28Z"/></g><g class="busy" transform="translate(503 48)"><title>Nov 2024 · 2 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v18h-32Z"/><path opacity=".4" d="M12 28l20-28v18l-20 28Z"/></g><g class="quiet" transform="translate(539 62)"><title>Dec 2024 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(116 111)"><title>Jan 2025 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="busy" transform="translate(152 95)"><title>Feb 2025 · 3 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v20h-32Z"/><path opacity=".4" d="M12 28l20-28v20l-20 28Z"/></g><g class="quiet" transform="translate(188 111)"><title>Mar 2025 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="busy" transform="translate(224 100)"><title>Apr 2025 · 1 commit</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v15h-32Z"/><path opacity=".4" d="M12 28l20-28v15l-20 28Z"/></g><g class="quiet" transform="translate(260 111)"><title>May 2025 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(296 111)"><title>Jun 2025 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(332 111)"><title>Jul 2025 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(368 111)"><title>Aug 2025 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="busy" transform="translate(404 93)"><title>Sep 2025 · 4 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v22h-32Z"/><path opacity=".4" d="M12 28l20-28v22l-20 28Z"/></g><g class="busy" transform="translate(440 100)"><title>Oct 2025 · 1 commit</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v15h-32Z"/><path opacity=".4" d="M12 28l20-28v15l-20 28Z"/></g><g class="busy" transform="translate(476 100)"><title>Nov 2025 · 1 commit</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v15h-32Z"/><path opacity=".4" d="M12 28l20-28v15l-20 28Z"/></g><g class="busy" transform="translate(512 64)"><title>Dec 2025 · 38 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v51h-32Z"/><path opacity=".4" d="M12 28l20-28v51l-20 28Z"/></g><g class="busy" transform="translate(89 149)"><title>Jan 2026 · 1 commit</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v15h-32Z"/><path opacity=".4" d="M12 28l20-28v15l-20 28Z"/></g><g class="quiet" transform="translate(125 160)"><title>Feb 2026 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="busy" transform="translate(161 149)"><title>Mar 2026 · 1 commit</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v15h-32Z"/><path opacity=".4" d="M12 28l20-28v15l-20 28Z"/></g><g class="quiet" transform="translate(197 160)"><title>Apr 2026 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(233 160)"><title>May 2026 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(269 160)"><title>Jun 2026 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(305 160)"><title>Jul 2026 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(341 160)"><title>Aug 2026 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="quiet" transform="translate(377 160)"><title>Sep 2026 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="busy" transform="translate(413 149)"><title>Oct 2026 · 1 commit</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v15h-32Z"/><path opacity=".4" d="M12 28l20-28v15l-20 28Z"/></g><g class="quiet" transform="translate(449 160)"><title>Nov 2026 · 0 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v4h-32Z"/><path opacity=".4" d="M12 28l20-28v4l-20 28Z"/></g><g class="busy" transform="translate(485 139)"><title>Dec 2026 · 6 commits</title><path d="M0 0h32l-20 28h-32Z"/><path opacity=".65" d="M-20 28h32v25h-32Z"/><path opacity=".4" d="M12 28l20-28v25l-20 28Z"/></g></svg></div>
+        <div><h4>Projects by language</h4><ul><li>HTML<svg class="meter" aria-hidden="true" width="100%" height="8"><rect width="100%" height="8" rx="2"/></svg><b>2</b></li><li>JavaScript<svg class="meter" aria-hidden="true" width="100%" height="8"><rect width="100%" height="8" rx="2"/></svg><b>2</b></li><li>CSS<svg class="meter" aria-hidden="true" width="100%" height="8"><rect width="50%" height="8" rx="2"/></svg><b>1</b></li><li>Dockerfile<svg class="meter" aria-hidden="true" width="100%" height="8"><rect width="50%" height="8" rx="2"/></svg><b>1</b></li><li>HCL<svg class="meter" aria-hidden="true" width="100%" height="8"><rect width="50%" height="8" rx="2"/></svg><b>1</b></li><li>Shell<svg class="meter" aria-hidden="true" width="100%" height="8"><rect width="50%" height="8" rx="2"/></svg><b>1</b></li></ul></div>
+        </div>
+        <h4>Cumulative commits</h4>
+        <div class="history"><svg viewBox="0 0 900 94" preserveAspectRatio="none" aria-hidden="true"><path d="M4 89H29V89H53V89H78V89H103V89H128V89H152V89H177V81H202V81H227V81H251V77H276V75H301V75H325V75H350V72H375V72H400V70H424V70H449V70H474V70H498V70H523V66H548V65H573V63H597V19H622V18H647V18H672V17H696V17H721V17H746V17H770V17H795V17H820V17H845V16H869V16H894V9V94H4Z" opacity=".12"/><path d="M4 89H29V89H53V89H78V89H103V89H128V89H152V89H177V81H202V81H227V81H251V77H276V75H301V75H325V75H350V72H375V72H400V70H424V70H449V70H474V70H498V70H523V66H548V65H573V63H597V19H622V18H647V18H672V17H696V17H721V17H746V17H770V17H795V17H820V17H845V16H869V16H894V9" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke" fill="none"/></svg></div>
+        <div class="range"><span>Jan 2024</span><span>Dec 29, 2026</span></div>
+        <details><summary>Monthly counts and how to read them</summary>
+        <p>Each block represents a month. Taller blocks mean more commits. The line tracks my running total across selected public projects, using GitHub author dates in UTC on the default branches. A project can count toward several languages.</p>
+        <table><caption>Commits by month</caption><thead><tr><th scope="col">Month</th><th scope="col">2024</th><th scope="col">2025</th><th scope="col">2026</th></tr></thead><tbody><tr><th scope="row">Jan</th><td>0</td><td>0</td><td>1</td></tr><tr><th scope="row">Feb</th><td>0</td><td>3</td><td>0</td></tr><tr><th scope="row">Mar</th><td>0</td><td>0</td><td>1</td></tr><tr><th scope="row">Apr</th><td>0</td><td>1</td><td>0</td></tr><tr><th scope="row">May</th><td>0</td><td>0</td><td>0</td></tr><tr><th scope="row">Jun</th><td>0</td><td>0</td><td>0</td></tr><tr><th scope="row">Jul</th><td>7</td><td>0</td><td>0</td></tr><tr><th scope="row">Aug</th><td>0</td><td>0</td><td>0</td></tr><tr><th scope="row">Sep</th><td>0</td><td>4</td><td>0</td></tr><tr><th scope="row">Oct</th><td>3</td><td>1</td><td>1</td></tr><tr><th scope="row">Nov</th><td>2</td><td>1</td><td>0</td></tr><tr><th scope="row">Dec</th><td>0</td><td>38</td><td>6</td></tr></tbody></table>
+        </details></div>
+        <!-- activity:end -->
       </section>
       <section id="contact" class="band contact">
         <div class="section-heading"><span class="index" aria-hidden="true">08</span><h2>Get in touch</h2></div>
