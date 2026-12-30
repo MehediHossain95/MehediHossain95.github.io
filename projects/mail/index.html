@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mail server operations | Md Mehedi Hossain</title>
-  <meta name="description" content="Let’s Encrypt renewed the certificate. Why is the mail server still serving the old one?">
+  <title>Mail server installation and operations | Md Mehedi Hossain</title>
+  <meta name="description" content="A full mail server installation, service startup and a Certbot deployment hook for Carbonio and Zimbra.">
   <link rel="canonical" href="https://mehedihossain95.github.io/projects/mail/">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Mail server operations | Md Mehedi Hossain">
-  <meta property="og:description" content="Let’s Encrypt renewed the certificate. Why is the mail server still serving the old one?">
+  <meta property="og:title" content="Mail server installation and operations | Md Mehedi Hossain">
+  <meta property="og:description" content="A full mail server installation, service startup and a Certbot deployment hook for Carbonio and Zimbra.">
   <meta property="og:url" content="https://mehedihossain95.github.io/projects/mail/">
   <meta property="og:image" content="https://mehedihossain95.github.io/assets/preview.png">
   <meta property="og:image:alt" content="Md Mehedi Hossain, cybersecurity and engineering">
@@ -46,7 +46,12 @@
     <article>
       <a href="/#projects">← Back to my work</a>
       <p class="eyebrow">Carbonio / Zimbra · Field notes</p>
-      <h1>Mail server operations</h1>
+      <h1>Mail server installation &amp; operations</h1>
+      <p class="lede">I installed the full mail server and automated certificate deployment as part of its ongoing maintenance.</p>
+      <h2>From installation to service startup</h2>
+      <p>My work included setting up the server, getting the mail services running and checking file permissions. During startup, a permissions problem can prevent a service from reading the files it needs.</p>
+      <a href="https://github.com/MehediHossain95/Mail-Server">Carbonio permissions and service startup on GitHub ↗</a>
+      <h2>Certificate automation</h2>
       <figure class="diagram"><img src="/assets/mail.svg" width="460" height="330" alt=""><figcaption>Certbot → Chain check → Mail service</figcaption></figure>
       <p class="lede">Renewal succeeded. Deployment didn’t.</p>
       <p>A certificate can be valid on disk while the mail service keeps presenting the previous one. My notes cover a specific failure in Carbonio and Zimbra. The deployment tool could not validate the issuer chain.</p>
